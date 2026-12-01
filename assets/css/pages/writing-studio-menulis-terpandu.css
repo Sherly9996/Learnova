@@ -1,0 +1,16 @@
+body[data-page="writing-studio-menulis-terpandu"] { --page-accent: var(--ln-sage); }
+body[data-page="writing-studio-menulis-terpandu"] main { min-width:0; }
+body[data-page="writing-studio-menulis-terpandu"] main img:not([class*="h-"]) { height:auto; }
+body[data-page="writing-studio-menulis-terpandu"] main button, body[data-page="writing-studio-menulis-terpandu"] main .activity-start-btn { cursor:pointer; }
+body[data-page="writing-studio-menulis-terpandu"] main .activity-start-btn { display:inline-flex;align-items:center;justify-content:center;min-width:96px;min-height:40px;padding:10px 24px;background:#507567!important;color:#fff!important;border:1px solid #507567;border-radius:999px;font-weight:700;text-decoration:none!important;box-shadow:0 3px 10px #241b3514; }
+body[data-page="writing-studio-menulis-terpandu"] main .activity-start-btn:hover { background:#3f6255!important;color:#fff!important;border-color:#3f6255; }
+body.comfort-contrast[data-page="writing-studio-menulis-terpandu"] main .activity-start-btn,body[data-comfort-contrast="on"][data-page="writing-studio-menulis-terpandu"] main .activity-start-btn {background:#173f30!important;color:#fff!important;border-color:#173f30!important;}
+
+#guided-choice-list .word-chip{color:#263b43!important;-webkit-text-fill-color:#263b43!important;background:#eaf3f7!important;border:2px solid #cbdfe6!important;font-weight:700!important;}
+#guided-choice-list .word-chip[aria-pressed='true']{background:#dcebe2!important;color:#244e3c!important;-webkit-text-fill-color:#244e3c!important;border-color:#739a85!important;}
+#feedback-banner{color:#263b43;}
+
+body[data-page="writing-studio-menulis-terpandu"] #guided-choice-list .word-chip,
+body[data-page="writing-studio-menulis-terpandu"] #guided-choice-list .word-chip *{color:#263b43!important;-webkit-text-fill-color:#263b43!important;opacity:1!important}
+body[data-page="writing-studio-menulis-terpandu"] #guided-choice-list .word-chip[aria-pressed="true"],
+body[data-page="writing-studio-menulis-terpandu"] #guided-choice-list .word-chip[aria-pressed="true"] *{color:#244e3c!important;-webkit-text-fill-color:#244e3c!important}

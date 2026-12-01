@@ -1,0 +1,4 @@
+#profile-avatar-img,.avatar-option img{object-fit:contain!important;}
+#type-word-panel{padding:12px!important;margin-top:8px!important;}
+#type-word-panel p{display:none!important;}
+#story-pause,.story-playback{display:none!important;}

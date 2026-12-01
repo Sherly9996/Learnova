@@ -1,0 +1,130 @@
+:root{--ln-action:#507567;--ln-action-hover:#3f6255;--ln-action-pressed:#294c3e;--ln-ink:#17231d;--ln-paper:#f5f1e8;--ln-card:#fffdf8;--ln-border:#526b5d;--ln-green:#214b39;--ln-green-ink:#fff;--ln-gold:#f3e6b7;--ln-gold-ink:#3e3215;--ln-blue:#e4edf2;--ln-blue-ink:#1d3e50}
+.activity-start-btn{background:var(--ln-action)!important;color:#fff!important;border:1px solid var(--ln-action)!important;text-decoration:none!important;font-weight:700!important}
+.activity-start-btn:hover{background:var(--ln-action-hover)!important;color:#fff!important;border-color:var(--ln-action-hover)!important}
+.activity-start-btn:active{background:var(--ln-action-pressed)!important;color:#fff!important;border-color:var(--ln-action-pressed)!important}
+.activity-start-btn:disabled,.activity-start-btn[aria-disabled=true]{background:#e3e9e5!important;color:#354b3e!important;border-color:#aabbb0!important;opacity:1!important;cursor:not-allowed!important}
+button.learnova-contrast-on,button[aria-label*="Kontras Nyaman"][aria-pressed=true],button[title*="Kontras Nyaman"][data-state=on]{background:#214b39!important;color:#fff!important;border:2px solid #214b39!important;box-shadow:0 0 0 3px rgba(33,75,57,.18)!important;font-weight:800!important}
+button.learnova-contrast-on *,button[aria-label*="Kontras Nyaman"][aria-pressed=true] *{color:#fff!important}
+button.learnova-read-aloud-active,button[aria-label*="Baca Nyaring"][aria-pressed=true]{background:#f3e6b7!important;color:#3e3215!important;border:2px solid #9c8544!important;box-shadow:0 0 0 3px rgba(156,133,68,.18)!important;font-weight:800!important}
+button.learnova-read-aloud-active *,button[aria-label*="Baca Nyaring"][aria-pressed=true] *{color:#3e3215!important}
+html.learnova-comfort-contrast{color-scheme:light;--ln-contrast-ink:#17231d;--ln-contrast-paper:#f5f1e8;--ln-contrast-surface:#eaf1ec;--ln-contrast-card:#fffdf8;--ln-contrast-primary:#214b39;--ln-contrast-primary-text:#fff;--ln-contrast-border:#526b5d}
+html.learnova-comfort-contrast body,html.learnova-comfort-contrast main{background:var(--ln-contrast-paper)!important;color:var(--ln-contrast-ink)!important}
+html.learnova-comfort-contrast header,html.learnova-comfort-contrast footer{background:var(--ln-contrast-surface)!important;color:var(--ln-contrast-ink)!important;border-color:#bdcfc3!important}
+html.learnova-comfort-contrast main section[class*="bg-"],html.learnova-comfort-contrast main article[class*="bg-"],html.learnova-comfort-contrast main .card{background:var(--ln-contrast-card)!important;color:var(--ln-contrast-ink)!important;border-color:#d1ddd4!important}
+html.learnova-comfort-contrast h1,html.learnova-comfort-contrast h2,html.learnova-comfort-contrast h3,html.learnova-comfort-contrast h4,html.learnova-comfort-contrast p,html.learnova-comfort-contrast li,html.learnova-comfort-contrast label,html.learnova-comfort-contrast small,html.learnova-comfort-contrast strong,html.learnova-comfort-contrast td,html.learnova-comfort-contrast th,html.learnova-comfort-contrast span:not(.material-symbols-outlined){color:#17231d!important}
+html.learnova-comfort-contrast a{color:#245b45!important;text-decoration:none!important}html.learnova-comfort-contrast a:hover,html.learnova-comfort-contrast a:focus-visible{color:#163f2e!important;text-decoration:none!important}
+html.learnova-comfort-contrast header nav a.learnova-nav-active,html.learnova-comfort-contrast header nav a[aria-current=page]{background:#d8e7dc!important;color:#173d2c!important;border:2px solid #426b54!important;box-shadow:0 0 0 2px rgba(66,107,84,.14)!important;font-weight:800!important}
+html.learnova-comfort-contrast button,html.learnova-comfort-contrast [role=button]{background:#fffdf8!important;color:#17231d!important;border:2px solid #708b7a!important;box-shadow:none!important;text-shadow:none!important;text-decoration:none!important}
+html.learnova-comfort-contrast button *,html.learnova-comfort-contrast [role=button] *{color:inherit!important;text-decoration:none!important}
+html.learnova-comfort-contrast button[class*="bg-primary"],html.learnova-comfort-contrast a[class*="bg-primary"],html.learnova-comfort-contrast button[class*="btn-primary"],html.learnova-comfort-contrast a[class*="btn-primary"],html.learnova-comfort-contrast button.btn-main,html.learnova-comfort-contrast a.btn-main,html.learnova-comfort-contrast .activity-start-btn:not(:disabled),html.learnova-comfort-contrast .learnova-access-done{background:#214b39!important;color:#fff!important;border-color:#214b39!important}
+html.learnova-comfort-contrast button[class*="bg-primary"] *,html.learnova-comfort-contrast a[class*="bg-primary"] *,html.learnova-comfort-contrast button[class*="btn-primary"] *,html.learnova-comfort-contrast a[class*="btn-primary"] *,html.learnova-comfort-contrast button.btn-main *,html.learnova-comfort-contrast a.btn-main *,html.learnova-comfort-contrast .activity-start-btn:not(:disabled) *{color:#fff!important}
+html.learnova-comfort-contrast button[class*="bg-tertiary"],html.learnova-comfort-contrast a[class*="bg-tertiary"],html.learnova-comfort-contrast button.btn-butter,html.learnova-comfort-contrast a.btn-butter{background:#f3e6b7!important;color:#3e3215!important;border-color:#9c8544!important}
+html.learnova-comfort-contrast button[class*="bg-tertiary"] *,html.learnova-comfort-contrast a[class*="bg-tertiary"] *,html.learnova-comfort-contrast button.btn-butter *,html.learnova-comfort-contrast a.btn-butter *{color:#3e3215!important}
+html.learnova-comfort-contrast button[class*="bg-secondary"],html.learnova-comfort-contrast a[class*="bg-secondary"],html.learnova-comfort-contrast button.btn-soft,html.learnova-comfort-contrast a.btn-soft{background:#e4edf2!important;color:#1d3e50!important;border-color:#7898a8!important}
+html.learnova-comfort-contrast button[class*="bg-secondary"] *,html.learnova-comfort-contrast a[class*="bg-secondary"] *,html.learnova-comfort-contrast button.btn-soft *,html.learnova-comfort-contrast a.btn-soft *{color:#1d3e50!important}
+html.learnova-comfort-contrast button[aria-pressed=true]:not(.learnova-contrast-on):not(.learnova-read-aloud-active),html.learnova-comfort-contrast button.is-selected,html.learnova-comfort-contrast .learnova-size-choice[aria-pressed=true],html.learnova-comfort-contrast .active-filter{background:#d6e6da!important;color:#173d2c!important;border:2px solid #315c46!important;font-weight:800!important}
+html.learnova-comfort-contrast button[aria-pressed=true]:not(.learnova-contrast-on):not(.learnova-read-aloud-active) *,html.learnova-comfort-contrast button.is-selected *,html.learnova-comfort-contrast .active-filter *{color:#173d2c!important}
+html.learnova-comfort-contrast button.learnova-contrast-on,html.learnova-comfort-contrast button[aria-label*="Kontras Nyaman"][aria-pressed=true]{background:#214b39!important;color:#fff!important;border-color:#214b39!important;box-shadow:0 0 0 3px rgba(33,75,57,.2)!important}
+html.learnova-comfort-contrast button.learnova-contrast-on *,html.learnova-comfort-contrast button[aria-label*="Kontras Nyaman"][aria-pressed=true] *{color:#fff!important}
+html.learnova-comfort-contrast button.learnova-read-aloud-active,html.learnova-comfort-contrast button[aria-label*="Baca Nyaring"][aria-pressed=true]{background:#f3e6b7!important;color:#3e3215!important;border-color:#9c8544!important;box-shadow:0 0 0 3px rgba(156,133,68,.2)!important}
+html.learnova-comfort-contrast button.learnova-read-aloud-active *,html.learnova-comfort-contrast button[aria-label*="Baca Nyaring"][aria-pressed=true] *{color:#3e3215!important}
+html.learnova-comfort-contrast button:disabled,html.learnova-comfort-contrast [aria-disabled=true]{background:#e5e9e6!important;color:#35443b!important;border-color:#9ca9a0!important;opacity:1!important;cursor:not-allowed!important}
+html.learnova-comfort-contrast button:disabled *,html.learnova-comfort-contrast [aria-disabled=true] *{color:#35443b!important}
+html.learnova-comfort-contrast input,html.learnova-comfort-contrast textarea,html.learnova-comfort-contrast select{background:#fffdf8!important;color:#17231d!important;border:2px solid #526b5d!important}
+html.learnova-comfort-contrast .story-passage{background:#fffaf1!important;color:#17231d!important;border:2px solid #8da696!important}
+html.learnova-comfort-contrast .story-word.is-speaking{background:#f4d76b!important;color:#1b241d!important;box-shadow:0 0 0 2px #775d13!important;border-radius:5px}
+html.learnova-comfort-contrast :focus-visible{outline:3px solid #1459b8!important;outline-offset:3px!important}
+
+html.learnova-comfort-contrast main .bg-inverse-surface {
+  background-color: #34274c !important;
+  color: #ffffff !important;
+  border: 2px solid #5f5276 !important;
+}
+html.learnova-comfort-contrast main .bg-inverse-surface h1,
+html.learnova-comfort-contrast main .bg-inverse-surface h2,
+html.learnova-comfort-contrast main .bg-inverse-surface h3,
+html.learnova-comfort-contrast main .bg-inverse-surface p,
+html.learnova-comfort-contrast main .bg-inverse-surface li,
+html.learnova-comfort-contrast main .bg-inverse-surface .text-surface-bright,
+html.learnova-comfort-contrast main .bg-inverse-surface .text-surface-dim {
+  color: #ffffff !important;
+}
+html.learnova-comfort-contrast main .bg-inverse-surface .bg-primary {
+  background-color: #507567 !important;
+  color: #ffffff !important;
+  border: 1px solid #b8d0c0 !important;
+}
+html.learnova-comfort-contrast main .bg-inverse-surface .bg-primary * {
+  color: #ffffff !important;
+}
+html.learnova-comfort-contrast main .bg-inverse-surface .bg-tertiary-fixed,
+html.learnova-comfort-contrast main .bg-inverse-surface a.bg-tertiary-fixed {
+  background-color: #f3e6b7 !important;
+  color: #3e3215 !important;
+  border: 2px solid #d1b85d !important;
+  text-decoration: none !important;
+}
+html.learnova-comfort-contrast main .bg-inverse-surface .bg-tertiary-fixed *,
+html.learnova-comfort-contrast main .bg-inverse-surface a.bg-tertiary-fixed * {
+  color: #3e3215 !important;
+  text-decoration: none !important;
+}
+html.learnova-comfort-contrast main .bg-inverse-surface a.bg-tertiary-fixed:hover {
+  background-color: #e8d48c !important;
+  border-color: #9c8544 !important;
+}
+html.learnova-comfort-contrast main .bg-inverse-surface a.bg-surface-container-lowest\/15,
+html.learnova-comfort-contrast main .bg-inverse-surface a[class*="bg-surface-container-lowest/15"] {
+  background-color: #eaf1ec !important;
+  color: #17231d !important;
+  border: 2px solid #b8cabe !important;
+  text-decoration: none !important;
+}
+html.learnova-comfort-contrast main .bg-inverse-surface a[class*="bg-surface-container-lowest/15"] *,
+html.learnova-comfort-contrast main .bg-inverse-surface a[class*="bg-surface-container-lowest/15"] .material-symbols-outlined {
+  color: #17231d !important;
+  text-decoration: none !important;
+}
+html.learnova-comfort-contrast main .bg-inverse-surface a[class*="bg-surface-container-lowest/15"]:hover {
+  background-color: #d8e7dc !important;
+  border-color: #526b5d !important;
+}
+html.learnova-comfort-contrast main .bg-inverse-surface .bg-surface-container-lowest\/10,
+html.learnova-comfort-contrast main .bg-inverse-surface [class*="bg-surface-container-lowest/10"] {
+  background-color: #f5f1e8 !important;
+  color: #17231d !important;
+  border: 2px solid #d1ddd4 !important;
+  backdrop-filter: none !important;
+}
+html.learnova-comfort-contrast main .bg-inverse-surface [class*="bg-surface-container-lowest/10"] *,
+html.learnova-comfort-contrast main .bg-inverse-surface [class*="bg-surface-container-lowest/10"] .material-symbols-outlined {
+  color: #17231d !important;
+}
+html.learnova-comfort-contrast main .bg-inverse-surface [class*="bg-surface-container-lowest/10"] .text-tertiary-fixed {
+  color: #805d00 !important;
+}
+html.learnova-comfort-contrast main .bg-inverse-surface .blur-3xl,
+html.learnova-comfort-contrast main .bg-inverse-surface .blur-2xl {
+  opacity: 0.08 !important;
+}
+
+[data-learnova-page="perjalanan-belajarku"] section:has(> div h2) .grid.grid-cols-2.md\:grid-cols-3.lg\:grid-cols-6 {align-items:stretch;}
+[data-learnova-page="perjalanan-belajarku"] section:has(> div h2) .grid.grid-cols-2.md\:grid-cols-3.lg\:grid-cols-6 > div {min-width:0; min-height:178px; padding:16px 10px; justify-content:flex-start; overflow:hidden;}
+[data-learnova-page="perjalanan-belajarku"] section:has(> div h2) .grid.grid-cols-2.md\:grid-cols-3.lg\:grid-cols-6 > div > span {display:block; width:100%; max-width:100%; white-space:normal; overflow-wrap:anywhere; word-break:normal; line-height:1.35; font-size:clamp(11px, .85vw, 13px); text-align:center;}
+[data-learnova-page="perjalanan-belajarku"] section:has(> div h2) .grid.grid-cols-2.md\:grid-cols-3.lg\:grid-cols-6 > div > div {width:52px;height:52px;min-width:52px;}
+[data-learnova-page="perjalanan-belajarku"] section:has(> div h2) .grid.grid-cols-2.md\:grid-cols-3.lg\:grid-cols-6 > div > div .material-symbols-outlined {font-size:26px;}
+
+#learnova-achievement-grid {display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;align-items:stretch;}
+#learnova-achievement-grid > div {display:flex!important;flex-direction:column!important;align-items:center!important;justify-content:flex-start!important;gap:8px!important;min-width:0!important;min-height:174px;padding:14px 10px!important;overflow:hidden!important;text-align:center!important;}
+#learnova-achievement-grid > div > span {display:block!important;width:100%!important;max-width:100%!important;white-space:normal!important;overflow-wrap:break-word!important;word-break:normal!important;line-height:1.35!important;font-size:13px!important;text-align:center!important;}
+#learnova-achievement-grid > div > div {width:50px!important;height:50px!important;min-width:50px!important;margin:0 auto 2px!important;}
+#learnova-achievement-grid > div > div .material-symbols-outlined {font-size:25px!important;}
+@media(min-width:768px){#learnova-achievement-grid{grid-template-columns:repeat(3,minmax(0,1fr));}}
+@media(min-width:1200px){#learnova-achievement-grid{grid-template-columns:repeat(6,minmax(0,1fr));}}
+.story-syllable.syllable-tone-1,.story-syllable.syllable-tone-2{color:inherit!important;background:transparent!important;}
+.story-word.is-speaking{background:#ffe8a3!important;color:#302510!important;border-radius:5px;outline:2px solid #d6a443;outline-offset:2px;}
+#student-logout-button{min-height:46px;font-weight:700;text-decoration:none;}
+
+#learnova-reading-ruler{position:fixed;left:0;right:0;top:35vh;height:54px;z-index:44;pointer-events:none;background:rgba(196,216,230,.24);border-top:1px solid rgba(87,125,150,.45);border-bottom:1px solid rgba(87,125,150,.45);box-shadow:0 0 0 100vmax rgba(35,48,55,.035)}
+html.learnova-line-guide #learnova-reading-ruler{display:block}
+#learnova-reading-ruler[hidden]{display:none!important}

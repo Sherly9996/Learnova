@@ -1,0 +1,6 @@
+body[data-learnova-page="index"] main{width:min(100% - 40px,1440px);margin-inline:auto}
+body[data-learnova-page="index"] main>section{margin-block:clamp(32px,5vw,76px)!important}
+body[data-learnova-page="index"] main p{max-width:68ch}
+body[data-learnova-page="index"] main h1{max-width:22ch}
+body[data-learnova-page="index"] main h2{max-width:28ch}
+@media(max-width:760px){body[data-learnova-page="index"] main{width:100%;}body[data-learnova-page="index"] main>section{margin-block:28px!important}}

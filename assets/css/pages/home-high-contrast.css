@@ -1,0 +1,7 @@
+body[data-page="home-high-contrast"] { --page-accent: var(--ln-sage); }
+body[data-page="home-high-contrast"] main { min-width:0; }
+body[data-page="home-high-contrast"] main img:not([class*="h-"]) { height:auto; }
+body[data-page="home-high-contrast"] main button, body[data-page="home-high-contrast"] main .activity-start-btn { cursor:pointer; }
+body[data-page="home-high-contrast"] main .activity-start-btn { display:inline-flex;align-items:center;justify-content:center;min-width:96px;min-height:40px;padding:10px 24px;background:#507567!important;color:#fff!important;border:1px solid #507567;border-radius:999px;font-weight:700;text-decoration:none!important;box-shadow:0 3px 10px #241b3514; }
+body[data-page="home-high-contrast"] main .activity-start-btn:hover { background:#3f6255!important;color:#fff!important;border-color:#3f6255; }
+body.comfort-contrast[data-page="home-high-contrast"] main .activity-start-btn,body[data-comfort-contrast="on"][data-page="home-high-contrast"] main .activity-start-btn {background:#173f30!important;color:#fff!important;border-color:#173f30!important;}

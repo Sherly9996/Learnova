@@ -1,0 +1,29 @@
+*{box-sizing:border-box}.admin-body{background:#f5f1e8;color:#23372e;font-family:"Plus Jakarta Sans",Arial,sans-serif}.admin-top{position:sticky;top:0;display:flex;align-items:center;justify-content:space-between;gap:24px;padding:12px 4vw;background:#fffdf8;border-bottom:1px solid #dce4dd;box-shadow:0 4px 18px #203d2b0b}.admin-brand img{width:160px;height:auto}.admin-top nav{display:flex;gap:10px;flex-wrap:wrap}.admin-top nav a{padding:10px 16px;border-radius:999px;text-decoration:none;font-weight:700;color:#315d49}.admin-top nav a:hover{background:#e4eee7}.admin-main{width:min(1200px,92vw);margin:32px auto;min-height:70vh}.admin-footer{text-align:center;padding:24px;color:#64756a}.admin-title{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:24px}.admin-title h1{margin:0;font-size:clamp(24px,3vw,36px)}.admin-card{background:#fffdf8;border:1px solid #e2e7e1;border-radius:20px;padding:24px;box-shadow:0 8px 28px #263b2d0b;margin-bottom:22px}.admin-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px}.admin-stat{padding:20px;border-radius:18px;background:#e6efe8}.admin-stat strong{display:block;font-size:32px}.admin-btn{display:inline-flex;align-items:center;justify-content:center;border:0;border-radius:999px;padding:11px 18px;background:#204d3b;color:#fff;font-weight:700;text-decoration:none;cursor:pointer}.admin-btn.secondary{background:#e6efe8;color:#204d3b}.admin-btn.danger{background:#9b2c2c;color:#fff}.admin-form{display:grid;gap:16px}.admin-form label{display:grid;gap:7px;font-weight:700}.admin-form input,.admin-form textarea,.admin-form select{width:100%;padding:12px 14px;border:1px solid #bdcbc0;border-radius:12px;background:#fff;color:#23372e;font:inherit}.admin-form textarea{min-height:110px;resize:vertical}.admin-table-wrap{overflow:auto}.admin-table{width:100%;border-collapse:collapse;min-width:700px}.admin-table th,.admin-table td{text-align:left;padding:13px;border-bottom:1px solid #e3e9e3;vertical-align:top}.admin-table th{background:#eaf1ec}.admin-actions{display:flex;gap:8px;flex-wrap:wrap}.admin-alert{padding:13px 16px;border-radius:12px;background:#e4eee7;margin-bottom:16px}.admin-login{max-width:460px;margin:7vh auto}.admin-muted{color:#65746b;font-size:14px}.option-row{display:grid;grid-template-columns:1fr auto;gap:8px}@media(max-width:700px){.admin-top{align-items:flex-start;flex-direction:column}.admin-top nav{gap:4px}.admin-card{padding:16px}}
+
+
+.admin-body .admin-form{width:100%;max-width:100%;gap:22px;font-size:15px}
+.admin-body .admin-form>label,.admin-body .admin-form .admin-grid>label{
+ display:grid;align-content:start;min-width:0;gap:9px;color:#40594a;
+ font-size:14px;font-weight:700;line-height:1.45
+}
+.admin-body .admin-form input:not([type="checkbox"]),
+.admin-body .admin-form textarea,.admin-body .admin-form select{
+ display:block;box-sizing:border-box;width:100%;min-width:0;min-height:48px;
+ padding:12px 15px;border:1px solid #cbd8ce;border-radius:12px;
+ background:#fff;color:#263b31;font:inherit;font-size:15px;line-height:1.5
+}
+.admin-body .admin-form textarea{min-height:140px;resize:vertical}
+.admin-body .admin-form .admin-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin:0}
+.admin-body .admin-form label:has(input[type="checkbox"]){
+ display:flex;align-items:center;gap:12px;min-height:58px;padding:13px 16px;
+ border:1px solid #dce7df;border-radius:14px;background:#f4f8f4;color:#365b49
+}
+.admin-body .admin-form label:has(input[type="checkbox"]) span{display:inline-flex;align-items:center;gap:11px;line-height:1.5}
+.admin-body .admin-form input[type="checkbox"]{
+ appearance:auto;-webkit-appearance:checkbox;display:inline-block;flex:0 0 22px;
+ width:22px!important;min-width:22px;max-width:22px;height:22px;min-height:22px!important;
+ margin:0;padding:0;accent-color:#285b46;cursor:pointer
+}
+.admin-body .admin-form button[type="submit"]{width:100%;min-height:50px;margin-top:2px;border-radius:14px;font-size:15px}
+@media(max-width:900px){.admin-body .admin-form .admin-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.admin-body .admin-form{gap:17px}.admin-body .admin-form .admin-grid{grid-template-columns:1fr}}

@@ -1,0 +1,17 @@
+body[data-page="profil-belajarku"] { --page-accent: var(--ln-sage); }
+body[data-page="profil-belajarku"] main { min-width:0; }
+body[data-page="profil-belajarku"] main img:not([class*="h-"]) { height:auto; }
+body[data-page="profil-belajarku"] main button, body[data-page="profil-belajarku"] main .activity-start-btn { cursor:pointer; }
+body[data-page="profil-belajarku"] main .activity-start-btn { display:inline-flex;align-items:center;justify-content:center;min-width:96px;min-height:40px;padding:10px 24px;background:#507567!important;color:#fff!important;border:1px solid #507567;border-radius:999px;font-weight:700;text-decoration:none!important;box-shadow:0 3px 10px #241b3514; }
+body[data-page="profil-belajarku"] main .activity-start-btn:hover { background:#3f6255!important;color:#fff!important;border-color:#3f6255; }
+body.comfort-contrast[data-page="profil-belajarku"] main .activity-start-btn,body[data-comfort-contrast="on"][data-page="profil-belajarku"] main .activity-start-btn {background:#173f30!important;color:#fff!important;border-color:#173f30!important;}
+
+body[data-page="profil-belajarku"] .pref-toggle{min-height:112px;max-width:100%;border:1px solid #d9e2dc;background:#fffdf8}
+body[data-page="profil-belajarku"] .pref-toggle.is-active{border-color:#789b88;background:#f5faf6}
+body[data-page="profil-belajarku"] .pref-toggle:focus-visible{outline:3px solid #b9d2c1;outline-offset:2px}
+body[data-page="profil-belajarku"] .pref-status{font-size:13px;line-height:1.4}
+.profile-preference-status{margin:0;padding:10px 14px;border-radius:12px;background:#eaf2f6;color:#345c4b;font-size:14px;font-weight:600}
+.profile-preference-status.is-error{background:#fff0ed;color:#8a3026}
+#learnova-reading-ruler{position:fixed;left:0;right:0;top:35vh;height:54px;z-index:44;pointer-events:none;background:rgba(196,216,230,.24);border-top:1px solid rgba(87,125,150,.45);border-bottom:1px solid rgba(87,125,150,.45);box-shadow:0 0 0 100vmax rgba(35,48,55,.035)}
+html.learnova-line-guide #learnova-reading-ruler{display:block}
+#learnova-reading-ruler[hidden]{display:none!important}
